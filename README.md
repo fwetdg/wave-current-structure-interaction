@@ -1,0 +1,1 @@
+The uploaded U0 and U0.2 are example files for wave-only and wave-current (following the current velocity of 0.2 m/s), respectively. Other wave current combination files only need to modify the flow velocity.
